@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -8,57 +8,74 @@
     <title>Portfolio</title>
 </head>
 
+<script src="script.js"></script>
+
 <body>
     <nav class="navbar">
 
         <div class="navlinks">
             <ul>
                 <li class="btn-grad"><a href="Accueil.html">Accueil</a></li>
-                <li class="btn-grad"><a href="A propos.html">A propos</a></li>
                 <li class="btn-grad"><a href="BTS-SIO.html">BTS SIO</a></li>
-                <li class="btn-grad"><a href="Veille technologique.html">Veille technologique</a></li>
+                <li class="btn-grad"><a href="A propos.html">A propos</a></li>
                 <li class="btn-grad"><a href="Ecole & Entreprise.html">Ecole & Entreprise</a></li>
                 <li class="btn-grad"><a href="Réalisations.html">Réalisations</a></li>
+                <li class="btn-grad"><a href="Veille technologique.html">Veille technologique</a></li>
+                <li class="btn-grad"><a href="contact.html">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <div class="bts">
-        <h1>BTS SIO</h1>
+    <!--navbar-mobile-->
+
+
+<div id="mobileMenu" class="dropdown-menu">
+    <ul>
+        <li><a href="A propos.html">Accueil</a></li>
+        <li><a href="BTS-SIO.html">BTS-SIO</a></li>
+        <li><a href="A propos.html">A propos</a></li>
+        <li><a href="Ecole & Entreprise.html">Ecole & Entreprise</a></li>
+        <li><a href="Réalisations.html">Réalisation</a></li>
+        <li><a href="Veille technologique.html">Veille technologique</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</div>
+
+
+    <!--navbar-mobile-->
+
+
+    <div class="bts-sections">
+        <section class="slam-section">
+            <div class="slam-image">
+                <img src="Photo/sio-slam.jpg" alt="SLAM">
+            </div>
+            <h2 class="card-title">Option SLAM</h2>
+            <p class="card-text">L’option SLAM (Solutions Logicielles et Applications Métiers) du BTS SIO forme les étudiants au développement d’applications et de logiciels adaptés aux besoins des entreprises.
+Elle se concentre sur la programmation, la conception de bases de données et la création de solutions métiers.</p>
+        </section>
+
+        <section class="sisr-section">
+            <div class="sisr-image">
+                <img src="Photo/SIO-SISR.jpg" alt="SISR">
+            </div>
+            <h2 class="card-2-title">Option SISR</h2>
+            <p class="card-2-text">L’option SISR Solutions d’Infrastructure, Systèmes et Réseaux du BTS SIO forme les étudiants à la conception, l’administration et la maintenance des réseaux et serveurs informatiques.
+Elle met l’accent sur la gestion des infrastructures, la sécurité des systèmes et le support aux utilisateurs.
+</p>
+        </section>
     </div>
 
-    <h2 class="option-slam">Option slam</h2>
-
-    <h2 class="option-sisr">Option sisr</h2>
-
-    
-    <div class="card">
-        <div class="card-inner">
-            <div class="card-front">
-                <p>Option Slam</p>
-            </div>
-            <div class="card-back">
-                <p>L'option solution logiciel et application metier du BTS SIO forme des spécialistes des logiciels. Les diplômés de cette formation sont capables de rédiger d’un cahier des charges, formuler des besoins et spécifications, développer et maintenir a jour des applications et les intégrer au sein de la société.</p>
-            </div>
-        </div>
-    </div>
+    <a class="Bts-link" href="https://www.aurlom.com/c-bts/cms/2452-bts-sio/2458-alternance.html" target="_blank">En savoir plus</a>
 
 
-    <div class="card2">
-        <div class="card-inner2">
-            <div class="card-front2">
-                <p>Option Sisr</p>
-            </div>
-            <div class="card-back2">
-                <p>l'option sisr forme pour répondre aux attentes des utilisateurs en assurant la disponibilité des services informatiques existants. Il  apprend à prendre en compte les besoins informatiques à accompagner la transformation numérique des services informatiques, tout en maintenant son employabilité. Il acquiert ainsi des compétences pour gérer le patrimoine informatique, répondre aux incidents, développer la présence de l'entreprise sur le Web..</p>
-            </div>
-        </div>
-    </div>
 
 
-    <footer class="footer-bts">
-        <span>Copyright &copy; 2025</span>
-    </footer>
+
+
+
+    <footer class="footer-container"> ... </footer>
+
 
 </body>
 
